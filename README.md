@@ -4,20 +4,20 @@ A personal portfolio documenting my internship experience and selected contribut
 
 ## Internship details
 
-| | |
-|---|---|
-| **Role** | Full Stack Developer Intern |
-| **Organization** | Indux Technology |
-| **Internship period** | 14 March 2026 – 13 October 2026 |
-| **Product** | [InduxCRM](https://induxcrm.induxtechnology.com) — web and React Native mobile CRM applications |
-| **Company website** | [induxtechnology.com](https://induxtechnology.com/) |
+|                       |                                                                                                 |
+| --------------------- | ----------------------------------------------------------------------------------------------- |
+| **Role**              | Full Stack Developer Intern                                                                     |
+| **Organization**      | Indux Technology                                                                                |
+| **Internship period** | 14 March 2026 – 13 October 2026                                                                 |
+| **Product**           | [InduxCRM](https://induxcrm.induxtechnology.com) — web and React Native mobile CRM applications |
+| **Company website**   | [induxtechnology.com](https://induxtechnology.com/)                                             |
 
 ## Portfolio documents
 
-- [Internship Certificate](certificate/Manish_Pawar_Internship_Certificate.pdf)
-- [Internship Work Summary](documentation/Manish_Pawar_Internship_Work_Summary.pdf)
-- [Contribution Overview](documentation/Contribution_Overview.pdf)
-- [Selected Work Highlights](highlights/Selected_Work_Highlights.md)
+- [Internship Certificate](https://github.com/PawarManish/induxTechnology-internship/blob/main/Manish_Pawar_Internship_Certificate.pdf)
+- [Internship Work Summary](https://github.com/PawarManish/induxTechnology-internship/blob/main/Manish_Pawar_Internship_Work_Summary.pdf)
+- [Contribution Overview](https://github.com/PawarManish/induxTechnology-internship/blob/main/Contribution_Overview.pdf)
+- [Selected Work Highlights](https://github.com/PawarManish/induxTechnology-internship/blob/main/Selected_Work_Highlights.md)
 
 ## Key contribution areas
 
